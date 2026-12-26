@@ -61,12 +61,6 @@
 
 <br/>
 
-## Uso de IA
->
-> Dúvidas pontuais, caçar bug, encher texto e discutir hipóteses. *Vibe coding* não.
-
-<br/>
-
 ## Métricas
 
 <p align="center">
